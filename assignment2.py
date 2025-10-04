@@ -37,7 +37,7 @@ class Car(Vehicle):
     def move(self):
         """Cars drive on roads"""
         if self.fuel > 0:
-            print(f"🚗 {self.name} is driving on the road! Vroom vroom!")
+            print(f"🚗 {self.name} is driving on the road!")
             self.is_moving = True
             self.fuel = self.fuel - 5
         else:
@@ -92,13 +92,13 @@ class Boat(Vehicle):
 
     def move(self):
         """Boats sail on water"""
-        print(f"🚤 {self.name} is sailing across the water! Splash splash!")
+        print(f"🚤 {self.name} is sailing across the water!")
         self.is_moving = True
 
     def anchor(self):
         """Drop anchor to stay in place"""
         if self.is_moving:
-            print(f"{self.name} drops anchor and stops. ⚓")
+            print(f"{self.name} drops anchor ⚓ and stops.")
             self.is_moving = False
         else:
             print(f"{self.name} already has anchor down.")
